@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LotteryGame🎮</title>
+  </head>
+  <style>
+    body {
+      background-color: rgb(176, 6, 255);
+    }
+    h1 {
+      text-align: center;
+      color: white;
+    }
+    .lottery-container {
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+    }
+    .box {
+      background-color: green;
+      color: whitesmoke;
+      justify-content: center;
+      text-align: center;
+      height: 60px;
+      width: 180px;
+      align-items: center;
+      display: flex;
+      font-weight: bold;
+      font-size: 20px;
+      margin: 5px;
+      border-radius: 10px;
+      
+    }
+    .lottery-container-sheet{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    #pickNumberBtn {
+      background-color: rgba(6, 172, 244, 0.664);
+      margin:5px;
+      padding: 8px;
+      border-radius: 10px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    #pickNumberBtn:hover {
+      cursor: pointer;
+      background-color: rgba(10, 135, 188, 0.664);;
+    }
+    .winningBox{
+      background-color: yellow;
+      color: black;
+    }
+    .highlitingBox {
+      border: 7px rgb(25, 16, 16) solid;
+    }
+    #result{
+      color: aliceblue;
+    }
+
+  </style>
+  <body>
+    <h1>Lottery game</h1>
+    <div class="lottery-container">
+      <div class="lottery-container-sheet" id="lotteryContainerSheet">
+        <!--div class="box highlitingBox">1.₹100 Cash</div>-->
+        <!--div class="box">2.Toy Car</div>
+        <div class="box">3.Chocolate Box</div>
+        <div class="box">4.₹500 Cash</div>
+        <div class="box">5.Toy Car</div>
+        <div class="box">6.Toy Car</div>
+        <div class="box">7.Toy Car</div>
+        <div class="box">8.Toy Car</div>
+        <div class="box">9.Toy Car</div>
+        <div class="box">10.Toy Car</div>-->
+      </div>
+      <h2 id="result"></h2>
+      <button id="pickNumberBtn">Lucky Draw</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
